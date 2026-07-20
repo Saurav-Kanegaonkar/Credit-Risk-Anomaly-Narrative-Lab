@@ -1,0 +1,8 @@
+metric,value
+total_source_rows,6555.0
+portfolio_exposure_usd,19781002794.309998
+expected_loss_usd,135111640.67000002
+critical_or_breach_items,4.0
+top_30_anomaly_exposure_usd,360786957.59
+failed_control_days,44.0
+highest_stress_lift_usd,4339564.52

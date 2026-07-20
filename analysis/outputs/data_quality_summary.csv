@@ -1,0 +1,5 @@
+flow_name,data_owner,check_days,failed_days,avg_missing_rate,max_latency_minutes,avg_duplicate_rate,failure_rate,control_risk_score
+limits_hub_utilization,Risk Engineering,181,8,0.0082353591160221,119.4,0.0027784530386740333,0.044,65.6
+risk_mart_to_reporting,Risk Engineering,181,14,0.009883425414364641,106.3,0.003287845303867403,0.077,61.5
+credit_lake_pd_lgd_feed,Credit Risk,181,12,0.009361878453038673,103.1,0.0030375690607734804,0.066,57.5
+market_factor_enrichment,Market Risk,181,10,0.009377348066298342,98.4,0.003107734806629834,0.055,53.2
